@@ -1,4 +1,4 @@
-# about.schiller.engineer
+# _˃ whoami
 
 I’m someone who enjoys looking behind the scenes, understanding how things fit together, and developing workable solutions to complex technical challenges.
 
