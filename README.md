@@ -1,6 +1,6 @@
 # _˃ whoami
 
-I’m someone who enjoys looking behind the scenes, understanding how things fit together, and developing workable solutions to complex technical challenges.
+My name is Sascha and I’m someone who enjoys looking behind the scenes, understanding how things fit together, and developing workable solutions to complex technical challenges.
 
 My focus is on network architecture, IT infrastructure, IT security, and Linux-based systems. I’m particularly interested in robust, scalable, and—as far as possible—transparent architectures. From routing and switching to high availability and redundancy, all the way to security concepts and infrastructure modernization.
 
